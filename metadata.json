@@ -1,0 +1,6 @@
+{
+  "name": "Taxi Go",
+  "description": "Швидке замовлення таксі з кабінетом водія та адмін-панеллю",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
